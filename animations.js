@@ -1,13 +1,13 @@
 // Native GIF images only. Keep off-screen animations on their still images.
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const animations = new Map();
-const observer = new IntersectionObserver(entries => {
+const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   for (const entry of entries) {
     const state = animations.get(entry.target);
     state.visible = entry.isIntersecting;
     state.update();
   }
-});
+}) : {observe() {}};
 for (const element of document.querySelectorAll('.animation')) {
   const image = element.querySelector('img');
   const button = element.querySelector('button');
@@ -17,7 +17,7 @@ for (const element of document.querySelectorAll('.animation')) {
   state.update = () => {
     const source = state.enabled && state.visible ? element.dataset.gif : element.dataset.still;
     if (image.getAttribute('src') !== source) image.src = source;
-    button.textContent = state.enabled ? 'Pause' : 'Animate';
+    button.textContent = state.enabled ? 'Pause GIF' : 'Animate GIF';
     button.setAttribute('aria-pressed', String(state.enabled));
   };
   button.addEventListener('click', () => {
