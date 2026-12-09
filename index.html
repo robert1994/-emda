@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet Ħemda, an ambient synthesizer by Robert Farrugia. Explore the instrument and read the illustrated quick-start manual.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ħemda — the instrument &amp; manual</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0e10;--gold:#edc456;--text:#eeeae0;--muted:#b5b3a9;--line:#343834}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:2rem}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Courier New",Courier,monospace}
+    a{color:inherit;text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}.wrap{max-width:1120px;margin:auto;padding:0 28px}
+    header{border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;min-height:84px;gap:24px}.brand{color:var(--gold);font-size:34px;font-weight:bold;text-decoration:none}.navlinks{display:flex;gap:28px;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+    .intro{padding:72px 0 42px;max-width:820px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:12px}h1{font-size:clamp(64px,12vw,128px);line-height:1;margin:20px 0 24px;letter-spacing:-.06em;color:var(--gold)}.lede{font-size:clamp(20px,3vw,27px);line-height:1.45;margin:0 0 22px;max-width:28em}.description{max-width:66ch;color:var(--muted);margin:0 0 28px}.button{display:inline-block;padding:13px 20px;background:var(--gold);border:1px solid var(--gold);color:var(--bg);font-size:14px;font-weight:bold;text-decoration:none}.button:hover{background:#ffdf82}.secondary{background:transparent;color:var(--gold)}.secondary:hover{color:var(--bg)}
+    .instrument{margin:0 0 64px}.instrument img{width:100%;height:auto;display:block;background:#faf8f3;border:1px solid var(--line)}figcaption{color:var(--muted);font-size:12px;padding-top:12px}
+    .manual{border-top:1px solid var(--line);padding:56px 0 64px;display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center}h2{font-size:clamp(29px,5vw,42px);line-height:1.2;font-weight:normal;margin:14px 0 22px;letter-spacing:-.04em}.manual p{max-width:51ch;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}.details{font-size:12px}.cover img{display:block;width:100%;height:auto;border:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:12px}.skip{position:absolute;left:15px;top:-100px;background:var(--gold);color:var(--bg);padding:10px}.skip:focus{top:12px}
+    @media(max-width:680px){.wrap{padding:0 20px}.nav{min-height:70px}.navlinks{gap:18px;font-size:11px}.intro{padding-top:46px}.instrument{margin-bottom:40px}.manual{grid-template-columns:1fr;gap:32px;padding:38px 0 46px}.cover{max-width:280px}.actions .button{width:100%;text-align:center}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to the instrument</a>
+  <header><div class="wrap nav"><a class="brand" href="./" aria-label="Ħemda home">ħ</a><nav class="navlinks" aria-label="Main navigation"><a href="#about">The instrument</a><a href="#manual">Manual</a></nav></div></header>
+  <main class="wrap">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div class="eyebrow">An instrument by Robert Farrugia</div>
+      <h1 id="name">Ħemda</h1>
+      <p class="lede">A small world of sound.</p>
+      <p class="description">Ħemda is a standalone ambient synthesizer. Play it from a MIDI keyboard, let it generate phrases, or bring in an external sound. Shape the textures and effects with your hands, while a little landscape responds as you play.</p>
+      <a class="button" href="manual/">Read the manual ↗</a>
+    </section>
+    <figure class="instrument"><img src="img/hemda-controls.jpg" width="1560" height="905" alt="Ħemda with a gold faceplate, black controls and its landscape display. Three level knobs are on the left, four push encoders below the screen, and five labelled buttons on the right."><figcaption>The instrument and its controls. An illustrated view of the gold-and-black Ħemda.</figcaption></figure>
+    <section class="manual" id="manual" aria-labelledby="manual-title">
+      <div><div class="eyebrow">Start here</div><h2 id="manual-title">Find your sound.<br>Make it yours.</h2><p>The illustrated quick start begins with choosing a sound. It then walks through the knobs, button taps and holds, effects, inputs, Sampler, Follow and Freeze.</p><p>Keep the last page handy for shortcuts, Arp, BPM and the Sound / FX page jumps.</p><div class="actions"><a class="button" href="manual/">Read online ↗</a><a class="button secondary" href="manual/Hemda%20Quick%20Start.pdf" download>Download PDF ↓</a></div><p class="details">4 illustrated pages · 1.4-r16 · 09 Dec 2026</p></div>
+      <a class="cover" href="manual/" aria-label="Read the illustrated Ħemda quick start"><img src="img/manual-cover.webp" width="596" height="842" alt="Manual cover: Choose your sound. Double-push encoder 1, turn to browse, then push once to select." loading="lazy"></a>
+    </section>
+  </main>
+  <footer><div class="wrap">Ħemda · Designed and built by Robert Farrugia.</div></footer>
+</body>
+</html>
