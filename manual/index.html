@@ -3,13 +3,19 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="The illustrated Ħemda guide: choose a sound, learn the controls, use effects and explore Sampler, Follow and Freeze.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Ħemda — the player’s guide</title><link rel="stylesheet" href="../style.css?v=b4b04813da5e">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Ħemda — the player’s guide</title><link rel="stylesheet" href="../style.css?v=ecb021dab96f">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip" href="#start">Skip to choosing a sound</a>
 <header><div class="wrap nav"><a class="brand" href="../" aria-label="Ħemda home">ħ</a><nav aria-label="Guide navigation"><a href="#start">Play</a><a href="#menus">Menus</a><a href="#controls">Controls</a><a href="#inputs">Inputs</a><a href="#faq">FAQ</a><a class="pdf-link" href="Hemda%20Quick%20Start.pdf" download>PDF ↓</a></nav></div></header>
-<main class="wrap"><section class="intro manual-intro"><figure class="intro-photo device-view" id="device"><div class="animation" data-gif="../media/hemda-device.gif?v=d93d8938e4ee" data-still="../img/hemda-device.png?v=dea81495f7a7"><img src="../media/hemda-device.gif?v=d93d8938e4ee" width="640" height="480" alt="Complete gold-and-black Ħemda with its enclosure, seven knobs, five switches and moving LCD" fetchpriority="high" decoding="async"><button class="motion-toggle" type="button" aria-pressed="true" aria-label="Toggle animation: Complete gold-and-black Ħemda with its enclosure, seven knobs, five switches and moving LCD">Pause</button></div><figcaption>Ħemda — front, rear and underside. <a href="../media/hemda-device.gif?v=d93d8938e4ee">Open GIF ↗</a></figcaption></figure>
+<main class="wrap"><section class="intro manual-intro"><figure class="intro-photo device-view" id="device">
+<div class="model-viewer" data-mesh="../models/device.mesh.gz?v=a777244f1589">
+<div class="viewer-stage"><img src="../img/hemda-device.png?v=dea81495f7a7" width="640" height="480" alt="Gold-and-black Ħemda, with its display, seven knobs and five switches" fetchpriority="high" decoding="async"><canvas width="640" height="480" tabindex="0" aria-label="Rotate Ħemda in 3D. Drag or use arrow keys; scroll, pinch or use plus and minus to zoom. Home resets the view."></canvas></div>
+<div class="viewer-tools" role="group" aria-label="Ħemda 3D views" hidden><button type="button" data-view="front">Front</button><button type="button" data-view="back">Back</button><button type="button" data-view="under">Under</button><button type="button" data-view="out" aria-label="Zoom out">−</button><button type="button" data-view="in" aria-label="Zoom in">+</button></div>
+<p class="viewer-status" role="status">Drag to rotate · scroll or pinch to zoom</p>
+</div><figcaption>Ħemda — take a look around.</figcaption></figure>
 <div class="guide-heading"><p class="eyebrow">Ħemda / the player’s guide</p><h1>Quick start.</h1><p>Choose a sound, find the menus, then use the controls.</p></div></section>
 <section class="menu-overview" id="menus" aria-labelledby="menus-heading">
 <p class="eyebrow">Start here</p><h2 id="menus-heading">Menus and shortcuts.</h2>
@@ -35,7 +41,12 @@
 <section id="controls">
 <p class="eyebrow">02 / controls</p><h2>Knobs and switches.</h2>
 <figure class="instrument"><a href="../img/hemda-controls.jpg" aria-label="Open the full-size labelled Ħemda illustration"><img src="../img/hemda-controls.jpg" width="1560" height="905" alt="Gold-and-black Ħemda with its landscape display. Three level knobs are on the left, four numbered push encoders below the screen, and five labelled side buttons on the right." loading="lazy"></a><figcaption>Your instrument at a glance. Tap the illustration to see the labels at full size.</figcaption></figure>
-<div class="hardware-preview" id="pcb"><h3>PCB — full rotation.</h3><figure class="screen-figure"><div class="animation" data-gif="../media/hemda-pcb.gif?v=422438c74477" data-still="../img/hemda-pcb.png?v=53e173e1d9c0"><img src="../img/hemda-pcb.png?v=53e173e1d9c0" width="640" height="480" alt="Ħemda S3 PCB rotating with its correct proportions" loading="lazy" decoding="async"><button class="motion-toggle" type="button" aria-pressed="true" aria-label="Toggle animation: Ħemda S3 PCB rotating with its correct proportions">Pause</button></div><figcaption>Ħemda S3 PCB — front, rear and underside. <a href="../media/hemda-pcb.gif?v=422438c74477">Open GIF ↗</a></figcaption></figure></div>
+<div class="hardware-preview" id="pcb"><h3>Inside Ħemda.</h3><figure class="screen-figure pcb-view">
+<div class="model-viewer" data-mesh="../models/pcb.mesh.gz?v=2cdcfae464a3">
+<div class="viewer-stage"><img src="../img/hemda-pcb.png?v=53e173e1d9c0" width="640" height="480" alt="Ħemda S3 circuit board" loading="lazy" decoding="async"><canvas width="640" height="480" tabindex="0" aria-label="Rotate the Ħemda PCB in 3D. Drag or use arrow keys; scroll, pinch or use plus and minus to zoom. Home resets the view."></canvas></div>
+<div class="viewer-tools" role="group" aria-label="PCB 3D views" hidden><button type="button" data-view="front">Front</button><button type="button" data-view="back">Back</button><button type="button" data-view="under">Under</button><button type="button" data-view="out" aria-label="Zoom out">−</button><button type="button" data-view="in" aria-label="Zoom in">+</button></div>
+<p class="viewer-status" role="status">Drag to rotate · scroll or pinch to zoom</p>
+</div><figcaption>Ħemda S3 PCB — turn it over to see the back.</figcaption></figure></div>
 <div class="two-up"><div><h3>The three left knobs</h3><p><strong>MASTER</strong> sets the overall level. By default, <strong>LINE 1</strong> selects a sound and <strong>LINE 2</strong> adjusts reverb. These knobs turn; they do not push.</p></div><div><h3>The four bottom encoders</h3><p>Each matches one screen card. <strong>Turn</strong> to change its main value. <strong>Hold the encoder while turning</strong> to edit its other row. Ordinary UP/DOWN taps step through rows and pages.</p></div></div>
 <p class="hint">Double-push = two quick pushes of the same encoder. Button hold = about 1.5 seconds. These are the factory assignments.</p>
 <div class="switch-grid">
@@ -88,4 +99,5 @@
 </main>
 <footer><div class="wrap">Ħemda · Robert Farrugia. <a href="../">The instrument</a> · <a href="Hemda%20Quick%20Start.pdf" download>Download the illustrated PDF</a></div></footer>
 <script src="../animations.js?v=e68e6abc5701" defer></script>
+<script src="../viewer.js?v=4739b8f2fbbe" defer></script>
 </body></html>
